@@ -1,0 +1,19 @@
+.body{
+     width: 100vw;
+     height: 100vh;
+}
+
+.Nav-Bar-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 2.6rem ;
+}
+
+.Footer-Bar-section{
+    position: fixed;
+    bottom: 0;
+}
+

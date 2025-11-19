@@ -1,0 +1,131 @@
+
+.NavBar{
+background-color: #282626;
+width: 60%;
+border-radius: 50px;
+height: 75px ;
+display: flex;
+justify-content: space-between;
+
+}
+
+.Nav-links{
+    display: flex;
+    margin-top: auto;
+    margin-left: 3rem ;
+    gap: 2rem ;
+}
+.Nav-links p{
+     color: #9393FF;
+     font-weight: 700;
+}
+.links{
+    text-decoration: none;
+}
+/* user Logo */
+
+.Nav-user{
+   display: flex;
+   align-items: center;
+   position: relative;
+   right: 1rem ;
+}
+
+.User-outer{
+    width: 60px ;
+    height: 60px ;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.User-Inner{
+
+    width: 35px ;
+    height: 35px ;
+    border-radius: 50%;
+    background-color:#4E4EEA;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px ;
+}
+.User-Inner-red1{
+     width: 7px;
+     height: 9px ;
+     background-color: red ;
+    border-radius: 80% / 100%;
+
+}
+.User-Inner-red2{
+     width: 8px;
+     height: 12px ;
+     background-color: red ;
+    border-radius: 80% / 100%;
+
+}
+.Triangle-overlay {
+    position: absolute;
+    top: 44px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 17px solid transparent;
+    border-right: 17px solid transparent;
+    border-bottom: 31px solid #4E4EEA;
+    z-index: 10;
+}
+
+
+
+/* Bottom black Cloud  */
+
+.Footer-container{
+    width: 100vw ;
+    height: 400px ;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+
+.Footer-Black_cloud{
+     width: 400px ;
+     height: 400px ;
+     background-color: black;
+     border-radius: 50%;
+     position: absolute;
+
+}
+
+.Footer-Black_cloud:nth-child(1){
+      left: -112px;
+    bottom: -91px;
+}
+.Footer-Black_cloud:nth-child(2){
+         left: +111px;
+    bottom: -211px;
+}
+.Footer-Black_cloud:nth-child(3){
+   left: +322px;
+    bottom: -273px;
+}
+.Footer-Black_cloud:nth-child(4){
+      left: +554px;
+    bottom: -226px;
+}
+.Footer-Black_cloud:nth-child(5){
+       left: +859px;
+    bottom: -156px;
+}
+.Footer-Black_cloud:nth-child(6){
+          left: +1082px;
+    bottom: -109px;
+}
+.Footer-Black_cloud:nth-child(7){
+          left: +1282px;
+    bottom: -19px;
+}

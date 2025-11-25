@@ -129,3 +129,128 @@ justify-content: space-between;
           left: +1282px;
     bottom: -19px;
 }
+
+.Cube{
+    width: 80px;
+    height: 80px;
+    background-color: red;
+    animation: up-down 1s ease-in-out infinite alternate;
+
+}
+.Cube-container{
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+}
+
+.Cube:nth-child(1){
+    background-color: #4E4EEA;
+    position: absolute;
+    top: 164%;
+    left: 35%;
+    transform: rotate(30deg);
+}
+.Cube:nth-child(2){
+    background-color: #000000;
+    position: absolute;
+    top: 391%;
+    left: 37%;
+    transform: rotate(-30deg);
+}
+.Cube:nth-child(3){
+    background-color: #ff0000;
+    position: absolute;
+    top: 449%;
+    left: 104%;
+    transform: rotate(69deg);
+}
+.Cube:nth-child(4){
+    background-color: #4E4EEA;
+    position: absolute;
+    top: 214%;
+    left: 129%;
+    transform: rotate(47deg);
+}
+.Cube:nth-child(5){
+    background-color: #00000000;
+}
+.Cube:nth-child(6){
+    background-color: #ff0000;
+    position: absolute;
+    top: 645%;
+    left: 156%;
+    transform: rotate(25deg);
+}
+.Cube:nth-child(7){
+    background-color: #ff0000;
+    position: absolute;
+    top: 283%;
+    left: 266%;
+    transform: rotate(-31deg);
+}
+.Cube:nth-child(8){
+    background-color: #4E4EEA;
+    position: absolute;
+    top: 663%;
+    left: 251%;
+    transform: rotate(-4deg);
+}
+.Cube:nth-child(9){
+    background-color: #ff000000;
+}
+.Cube:nth-child(10){
+    background-color: #00000000;
+}
+.Cube:nth-child(12){
+    background-color: #000000;
+    position: absolute;
+    top: 541%;
+    left: 368%;
+    transform: rotate(25deg);
+}
+.Cube:nth-child(13){
+    background-color: #4E4EEA;
+    position: absolute;
+    top: 276%;
+    left: 399%;
+    transform: rotate(-1deg);
+}
+.Cube:nth-child(11){
+    background-color: #ff0000;
+    position: absolute;
+    top: 663%;
+    left: 251%;
+    transform: rotate(-4deg);
+    
+}
+.Cube:nth-child(14){
+    background-color: #ff0000;
+    position: absolute;
+    top: 357%;
+    left: 486%;
+    transform: rotate(29deg);
+}
+.Cube:nth-child(15){
+    background-color: #4E4EEA;
+    position: absolute;
+    top: 112%;
+    left: 523%;
+    transform: rotate(-32deg);
+}
+.Cube:nth-child(16){
+    background-color: #4E4EEA;
+    position: absolute;
+    top: 541%;
+    left: 451%;
+    transform: rotate(-60deg);
+}
+
+@keyframes up-down {
+    from{
+        transform: translateY(2px) ;
+   
+    }
+    to{
+        transform: translateY(-6px) ;
+    }
+}
